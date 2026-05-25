@@ -1,0 +1,21 @@
+# captcha_solver dependencies
+# Install with: pip install -r requirements.txt
+
+# Local OCR
+ddddocr>=1.4.11
+
+# Image processing
+Pillow>=10.0.0
+
+# LangChain + Azure OpenAI (for GPT-4o)
+langchain-core>=0.2.0
+langchain-openai>=0.1.0
+
+# Raw HTTP client (for Claude Anthropic Foundry endpoint)
+httpx>=0.27.0
+
+# Raw OpenAI client (for Kimi-K2.6 OpenAI-compatible endpoint)
+openai>=1.30.0
+
+# Optional: load .env files automatically
+python-dotenv>=1.0.0
